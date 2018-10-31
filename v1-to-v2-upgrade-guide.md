@@ -24,7 +24,9 @@
   - RadioGroupComponent is now RadioGroup
   - RadioComponent is now Radio
   - SwitchComponent is now Switch
+- Modal and ModalOverlay now use `theme` instead of `modalType`
 
 # Removals
 - removed unused button-menu component
+- removed unused popover component
 - removed "default" as an `size` or `type` option for most cases
