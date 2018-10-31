@@ -29,4 +29,4 @@
 # Removals
 - removed unused button-menu component
 - removed unused popover component
-- removed "default" as an `size` or `type` option for most cases
+- removed "default" as a `size` or `type` option for most cases
