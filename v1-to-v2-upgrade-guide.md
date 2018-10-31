@@ -5,5 +5,6 @@
 - Banner has been deprecated in favour of Notification. Banner is set to be removed with v3
   - NotificationModule replaces BannerModule
   - NotificationContent replaces BannerContent
-  - InlineNotification replaces Banner
+  - Notification replaces Banner
+  - Toast stays the same
 
