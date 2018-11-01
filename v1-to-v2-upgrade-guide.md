@@ -1,3 +1,8 @@
+# Additions
+- PlaceholderModule
+  - unifies DialogPlaceholder and ModalPlaceholder into one component
+  - provides a single service for components to render out of flow elements into
+
 # Deprecations
 - Switch has been deprecated in favor of Toggle. Switch is set to be removed with v3
   - ToggleModule replaces SwitchModule
