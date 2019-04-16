@@ -1,1 +1,14 @@
 Welcome to the carbon-components-angular wiki!
+
+### Upgrade guides
+- [v1 to v2](https://github.com/IBM/carbon-components-angular/wiki/v1-to-v2-upgrade-guide)
+- [v2 to v3](https://github.com/IBM/carbon-components-angular/wiki/v2-to-v3-upgrade-guide)
+
+### Component development resources
+- [Style guide](https://github.com/IBM/carbon-components-angular/wiki/Style-guide)
+- [General component API guidelines](https://github.com/IBM/carbon-components-angular/wiki/Component-API-guidelines)
+- [Release roadmap](https://github.com/IBM/carbon-components-angular/wiki/Release-Roadmap)
+
+### External resources
+- [Carbon components](https://github.com/IBM/carbon-components)
+- [Carbon Angular starter](https://github.com/carbon-design-system/carbon-angular-starter)
