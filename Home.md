@@ -1,6 +1,4 @@
-Welcome to the carbon-components-angular wiki!
-
-### Upgrade guides
+ ### Upgrade guides
 - [v1 to v2](https://github.com/IBM/carbon-components-angular/wiki/v1-to-v2-upgrade-guide)
 - [v2 to v3](https://github.com/IBM/carbon-components-angular/wiki/v2-to-v3-upgrade-guide)
 
