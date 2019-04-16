@@ -21,10 +21,6 @@ Don't:
 @Input() items;
 // what possible options can we pass in?
 @Input() type = "single";
-// our accessibility Inputs aren't limited to just aria tags
-@Input() ariaLabel = "";
-// since there's no aria-description tag this could be confusing
-@Input() a11yDescription = "";
 // descriptive is good, however this is a sign the component may need 
 // to be refactored, or broken down into composable sub-components.
 @Input() isMenuOpen: boolean = false;
