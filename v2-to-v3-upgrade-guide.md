@@ -23,3 +23,8 @@ h1 {
 
 # Removals
 - Remove the `components-x` feature flag
+- Banner is now removed
+  - NotificationModule replaces BannerModule
+  - NotificationContent replaces BannerContent
+  - Notification replaces Banner
+  - Toast stays the same
