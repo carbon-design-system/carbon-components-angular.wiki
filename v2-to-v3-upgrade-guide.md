@@ -6,6 +6,7 @@
 
 # Deprecations
 - Search size `lg` has been deprecated and replaced by `xl`
+- The `isExperimental` function will also be deprecated
 
 # Changes
 - `@carbon/icons-angular` now uses specific import paths for icons
