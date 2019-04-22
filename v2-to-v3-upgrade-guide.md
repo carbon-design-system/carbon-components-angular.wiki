@@ -20,15 +20,15 @@ h1 {
     @include type-style('productive-heading-05');
 }
 ```
-
-# Removals
-- Remove the `components-x` feature flag
-- Banner is now removed
+- Banner has been replaced
   - NotificationModule replaces BannerModule
   - NotificationContent replaces BannerContent
   - Notification replaces Banner
   - Toast stays the same
-- Switch is now removed
+- Switch has been replaced
   - ToggleModule replaces SwitchModule
   - ToggleChange replaces SwitchChange
   - ToggleState replaces SwitchState
+
+# Removals
+- Remove the `components-x` feature flag
