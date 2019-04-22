@@ -32,4 +32,3 @@ h1 {
   - ToggleModule replaces SwitchModule
   - ToggleChange replaces SwitchChange
   - ToggleState replaces SwitchState
-- 
