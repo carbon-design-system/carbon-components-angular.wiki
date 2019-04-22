@@ -4,6 +4,9 @@
 - `@carbon/icons-angular` ^10.1.0 is now a peer dependency
 - `carbon-components` ^10.0.0
 
+# Deprecations
+- Search size `lg` has been deprecated and replaced by `xl`
+
 # Changes
 - `@carbon/icons-angular` now uses specific import paths for icons
 ```typescript
