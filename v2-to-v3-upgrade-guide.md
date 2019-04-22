@@ -14,4 +14,4 @@ h1 {
 ```
 
 # Removals
-- Remove the experimental feature flag
+- Remove the `components-x` feature flag
