@@ -1,6 +1,7 @@
 **Take a look at our [carbon-angular-starter](https://github.com/carbon-design-system/carbon-angular-starter) for a quickstart on v3**
 
 # Additions
+- `carbon-components` ^10.0.0
 - `@carbon/icons-angular` ^10.1.0 is now a peer dependency
 
 # Changes
