@@ -28,3 +28,8 @@ h1 {
   - NotificationContent replaces BannerContent
   - Notification replaces Banner
   - Toast stays the same
+- Switch is now removed
+  - ToggleModule replaces SwitchModule
+  - ToggleChange replaces SwitchChange
+  - ToggleState replaces SwitchState
+- 
