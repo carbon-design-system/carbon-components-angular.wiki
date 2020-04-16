@@ -60,7 +60,28 @@ The combination of `isOpen` and `isOpenChange` also makes them eligible for doub
 ```
 
 # Deprecations
-- thing
+#### Checkbox
+- `CheckboxChange` and the `change` output - use `checkedChange` instead
+- `size` input on `ibm-checkbox`
+- `nested` input on `ibm-checkbox`
+- `aria-label` and `aria-labelledby` as input - use `ariaLabel` and `ariaLabelledby` instead
+
+#### Toggle
+- `ToggleChange` and `change` output - use `checkedChange` instead
+
+#### Combobox
+- `size` input
+
+#### Dialog
+- Instance method `closeAll` - use the static `DialogService.closeAll` instead
+
+#### Dropdown
+- `size` input in `ibm-dropdown`/`ibm-dropdown-list`/`AbstractDropdownView`
+- `value` input in `ibm-dropdown` - use `itemValueKey` instead
+
+#### Modal
+- `modalLabel` in `ibm-modal` - use `ariaLabel` instead
+
 
 # Changes
 #### `DialogService` refactor
