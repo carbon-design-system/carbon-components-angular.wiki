@@ -21,7 +21,7 @@ New:
 The `ibm-modal` component can now be used in a standard component template, and does not required the use of the `ModalService` or extending `BaseModal`. `ModalService` is still available and recommended as an easy way to encapsulate your modal code, or open our data driven modals such as the `AlertModal`.
 
 Example:
-```
+```html
 <!-- component template -->
 <ibm-modal [open]="showModal">
     <!-- modal contents -->
@@ -29,19 +29,22 @@ Example:
 <!-- component template -->
 ```
 
-#### `open` input in overflow menu
+#### `open` input and `openChange` output in overflow menu
 The `ibm-overflow-menu` component now supports an `open` input to allow for programmatic control over the open/closed state of the menu.
 
 Example:
-```
+```html
 <ibm-overflow-menu [open]="menuOpen">
     <!-- menu items here -->
 </ibm-overflow-menu>
 ```
 
-#### `isOpen` input in dialog (Tooltip an Overflow menu directives)
+#### `isOpen` input and `isOpenChange` output in dialog (Tooltip an Overflow menu directives)
+The `ibmDialog` and descendant (`ibmTooltip` and `ibmOverflowMenu`) directives now support the `isOpen` input and `isOpenChange` output for programmatic control over the open/closed state of the dialog.
+
 Example:
-```
+```html
+<button ibmTooltip="Hello, world!" [isOpen]="tooltipOpen">I'm a tooltip!</button>
 ```
 
 # Deprecations
