@@ -119,3 +119,16 @@ The combination of `isOpen` and `isOpenChange` also makes them eligible for doub
 
 #### Number
 - `Number` as a valid export for `NumberComponent`
+
+#### Search
+- `SearchChange` and `change` as a valid output event type - use `valueChange` instead
+
+#### Select
+- `selected` output - use `valueChange` instead
+
+#### Table
+- `ibmDataGridFocus` directive
+- `enableRowSelect` input on `ibm-table`
+
+#### UI Shell
+- `ibm-sidenav-header` component
