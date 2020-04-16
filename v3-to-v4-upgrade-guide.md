@@ -26,8 +26,14 @@ New:
 ```
 
 #### `open` input in overflow menu
+Example:
+```
+```
 
 #### `isOpen` input in dialog (Tooltip an Overflow menu directives)
+Example:
+```
+```
 
 # Deprecations
 - thing
