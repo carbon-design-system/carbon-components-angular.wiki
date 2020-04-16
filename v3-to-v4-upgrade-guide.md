@@ -107,3 +107,15 @@ The combination of `isOpen` and `isOpenChange` also makes them eligible for doub
 
 #### Dropdown
 - `appendToBody` input - use `appendInline` instead
+
+#### Experimental service
+- `experimentalEnabled` and `isExperimental`
+
+#### Modal
+- `modalType`, `modalLabel`, `modalTitle`, and `modalContent` as valid properties in `AlertModalData`
+- Removed the entire `ibm-modal-placeholder` component - use `ibm-placeholder instead
+- `AnimationsModule` and `@angular/animations` as a dependency 
+- The modal `@Modal` decorator
+
+#### Number
+- `Number` as a valid export for `NumberComponent`
