@@ -59,6 +59,8 @@ The combination of `isOpen` and `isOpenChange` also makes them eligible for doub
 <button ibmTooltip="Hello, world!" [(isOpen)]="tooltipState">I'm a double bound tooltip!</button>
 ```
 
+#### `updateConfig` method in `Dialog`
+
 # Deprecations
 #### Checkbox
 - `CheckboxChange` and the `change` output - use `checkedChange` instead
@@ -82,10 +84,26 @@ The combination of `isOpen` and `isOpenChange` also makes them eligible for doub
 #### Modal
 - `modalLabel` in `ibm-modal` - use `ariaLabel` instead
 
-
 # Changes
 #### `DialogService` refactor
-- thing
+- `setContext` method replaces `create` as the method to initialize the service for a given dialog type
+
+#### Dropdown
+- Made `appendInline` more intelligent - It will try to append inline more frequently, it will only append to the `ibm-placeholder`/body if it's contained (at some point between it and the body element) within a scrolling container or it is explicitly set to `false`.
 
 # Removals
-- thing
+#### Content Switcher
+- `label` input - use `ariaLabel` instead
+
+#### Datepicker
+- `flatpickrOptionsRange` input - use `flatpickrOptions` and set `range` to true instead
+
+#### Dialog
+- Removed the entire `ibm-dialog-placeholder` component - use `ibm-placeholder` instead
+- Made `ElementService` manditory for `Dialog` subclasses
+- `appendToBody` input - use `appendInline` instead
+- Simplified the `close` method in `DialogService` to just take `close(dialogRef: ComponentRef<Dialog>)`
+
+
+#### Dropdown
+- `appendToBody` input - use `appendInline` instead
