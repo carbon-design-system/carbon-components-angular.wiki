@@ -17,6 +17,14 @@ New:
 
 #### Simpler modal usage option
 
+Old:
+```
+```
+
+New:
+```
+```
+
 #### `open` input in overflow menu
 
 #### `isOpen` input in dialog (Tooltip an Overflow menu directives)
