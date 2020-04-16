@@ -17,6 +17,10 @@ New:
 
 #### Simpler modal usage option
 
+#### `open` input in overflow menu
+
+#### `isOpen` input in dialog (Tooltip an Overflow menu directives)
+
 # Deprecations
 - thing
 
