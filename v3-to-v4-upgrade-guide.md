@@ -15,6 +15,8 @@ New:
 </modal>
 ```
 
+#### Simpler modal usage option
+
 # Deprecations
 - thing
 
