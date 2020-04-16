@@ -30,11 +30,18 @@ Example:
 ```
 
 #### `open` input and `openChange` output in overflow menu
-The `ibm-overflow-menu` component now supports an `open` input to allow for programmatic control over the open/closed state of the menu.
+The `ibm-overflow-menu` component now supports an `open` input and `openChange` output to allow for programmatic control over the open/closed state of the menu.
 
 Example:
 ```html
 <ibm-overflow-menu [open]="menuOpen">
+    <!-- menu items here -->
+</ibm-overflow-menu>
+```
+
+The combination of `open` and `openChange` also makes them eligible for double binding:
+```html
+<ibm-overflow-menu [(open)]="menuOpenState">
     <!-- menu items here -->
 </ibm-overflow-menu>
 ```
@@ -45,6 +52,11 @@ The `ibmDialog` and descendant (`ibmTooltip` and `ibmOverflowMenu`) directives n
 Example:
 ```html
 <button ibmTooltip="Hello, world!" [isOpen]="tooltipOpen">I'm a tooltip!</button>
+```
+
+The combination of `isOpen` and `isOpenChange` also makes them eligible for double binding:
+```html
+<button ibmTooltip="Hello, world!" [(isOpen)]="tooltipState">I'm a double bound tooltip!</button>
 ```
 
 # Deprecations
