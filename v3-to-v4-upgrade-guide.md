@@ -18,7 +18,7 @@ New:
 ```
 
 #### Simpler modal usage option
-The `ibm-modal` component can now be used in a standard component template, and does not required the use of the `ModalService` or extending `BaseModal`. `ModalService` is still available and recommended as an easy way to encapsulate your modal code, or open our data driven modals such as the `AlertModal`.
+The `ibm-modal` component can now be used in a standard component template, and does not require the use of the `ModalService` or extending `BaseModal`. `ModalService` is still available and recommended as an easy way to encapsulate your modal code, or open our data driven modals such as the `AlertModal`.
 
 Example:
 ```html
