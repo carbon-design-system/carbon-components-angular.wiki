@@ -15,4 +15,4 @@ Key updates:
   - Both old a new forms are supported, but the new form should help the compiler removed unused code
 - A brand new documentation site was released: angular.carbondesignsystem.com/documentation/
 - IconModule - a new, more bundle efficient way to use icons: https://angular.carbondesignsystem.com/documentation/modules/src_icon.html
-- `@carbon/icons-angular` v11 _and_ the experimental v12
+- A major refactor to `@carbon/icons-angular`, including releasing v11 _and_ the experimental v12
