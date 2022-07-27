@@ -2,6 +2,7 @@
 - [v1 to v2](https://github.com/IBM/carbon-components-angular/wiki/v1-to-v2-upgrade-guide)
 - [v2 to v3](https://github.com/IBM/carbon-components-angular/wiki/v2-to-v3-upgrade-guide)
 - [v3 to v4](https://github.com/IBM/carbon-components-angular/wiki/v3-to-v4-upgrade-guide)
+- [v4 to v5](https://github.com/IBM/carbon-components-angular/wiki/v4-to-v5-upgrade-guide)
 
 ### Component development resources
 - [Style guide](https://github.com/IBM/carbon-components-angular/wiki/Style-guide)
