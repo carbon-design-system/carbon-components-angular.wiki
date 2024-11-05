@@ -738,7 +738,7 @@ Components not listed have minimal changes and should not effect your migration.
 - #### Structured List
 	- Improved accessibility, styles are applied to row on `focus` event.
 	- You can now dynamically set `selected` for a List Row
-	- `border` input did not apply any styles hence, has been removed. If you are using this prop, remove it.
+	- `border` & `nowrap` input did not apply any styles hence, removed. If you are using this prop, remove them.
 	- You can now align content with margin using `flushed` property
 
 - #### Table
