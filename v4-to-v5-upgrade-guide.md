@@ -98,7 +98,7 @@ Components not listed have minimal changes and should not effect your migration.
 - #### Button
 	 - Button directive has major changes. The directive no longer supports standalone icons, instead use the newly `cds-icon-button` component.
 	- `cdsButton` (Directive)
-		- `size` types have been updated to be consistent with other components. We longer supports `normal` value, instead use `md`. A new size option has also been added `2xl`. Hence, following size options can now be used: `sm`, `md` (default), `lg`, `xl`, `2xl`.
+		- `size` types have been updated to be consistent with other components. We longer supports `field` value, instead use `md`. A new size option has also been added `2xl`. Hence, following size options can now be used: `sm`, `md` (default), `lg`, `xl`, `2xl`.
 		- `type` (Button type), no longer accepts `toolbar-action` as a value as it was not used in v4.
 		- Button directive no longer supports assistive text (tooltips for icon), hence `hasAssistiveText`, `assistiveTextPlacement`, `assistiveTextAlignment` input properties have been removed, if you use these options switch to Icon button.
 
@@ -743,6 +743,8 @@ Components not listed have minimal changes and should not effect your migration.
 
 - #### Table
 	- Drag & drop features from our legacy code base has been commented out until Carbon supports it out of the box.
+
+	- Table no longer supports size `sh`, instead use `xs`.
 
 	- Filter button has been removed from `TableHeadCell` as it was part of our legacy code base.
 
