@@ -16,9 +16,51 @@ All services inside Carbon Angular components are now injected using Angular's `
 
 **Backwards compatibility:** If you `extend` a Carbon Angular component, constructor injection will continue to work in v6. However, we recommend migrating your own components to use `inject()` as well, as constructor-based injection in extended components will be removed in a future major version.
 
+**Before (v5):**
+```typescript
+@Component({ ... })
+export class MyComponent extends Accordion {
+  constructor(private myService: MyService, changeDetectorRef: ChangeDetectorRef) {
+    super(changeDetectorRef);
+  }
+}
+```
+
+**After (v6, recommended):**
+```typescript
+@Component({ ... })
+export class MyComponent extends Accordion {
+  private myService = inject(MyService);
+  // Can Access `ChangeDetectorRef` via this.changeDetctorRef
+}
+```
+
 ### Standalone Components
 
 All Carbon Angular components are now available as standalone components. NgModule-based imports remain supported for backwards compatibility.
+
+**Using a component as standalone (v6):**
+```typescript
+import { AccordionModule } from 'carbon-components-angular';
+
+@Component({
+  standalone: true,
+  imports: [Accordion, AccordionItem], // Can still use AccordionModule
+  ...
+})
+export class MyComponent {}
+```
+
+**Using via NgModule (still supported):**
+```typescript
+import { AccordionModule } from 'carbon-components-angular';
+
+@NgModule({
+  imports: [AccordionModule],
+  ...
+})
+export class MyModule {}
+```
 
 ### Control Flow Syntax
 
