@@ -68,6 +68,12 @@ All component templates have been migrated from structural directives (`*ngIf`, 
 
 ## Component Changes
 
-### Toggle
+### Date Picker / Date Picker Input
+* Now applies wrapper class (`cds--form-item`) directly to the host
+* Adds fluid support (Template change may impact styling)
 
+### Select
+* Now applies wrapper class (`cds--form-item`/`cds--select--fluid`) directly to the host
+
+### Toggle
 The `Toggle` component no longer extends the `Checkbox` component. Starting in v5, `Toggle` uses a `<button>` element internally to manage state rather than a `<checkbox>` input.
