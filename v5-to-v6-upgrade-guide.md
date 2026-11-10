@@ -8,7 +8,7 @@ CCA@v6 upgrades the library from Angular 14 to Angular 20, and drops support for
 	- `@carbon/styles`: `^1.97.0`
 - Follow the [Angular update guide](https://angular.dev/update-guide) to upgrade your application to Angular 20 before upgrading CCA.
 
-> **Looking ahead to v7:** CCA v7 will cover Carbon 12 and will be a complete rewrite, built on top of [Carbon Web Components](https://web-components.carbondesignsystem.com/). We'll share more details and a migration guide closer to its release.
+> **Looking ahead to v7:** `@carbon/angular` will cover Carbon 12 and will be a complete rewrite, built on top of [Carbon Web Components](https://web-components.carbondesignsystem.com/). We'll share more details and a migration guide closer to its release.
 
 
 ## Common changes
